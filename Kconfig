@@ -1,0 +1,8 @@
+# LoTom shield custom module Kconfig
+config LOTOM_TB_DEFAULT_CPI
+    int "LoTom default PMW3610 CPI"
+    default 800
+    range 200 3200
+    help
+      Default CPI used for the right-side PMW3610 trackball and relayed from
+      the left central half.
