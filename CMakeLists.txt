@@ -2,6 +2,7 @@ if(CONFIG_SHIELD_LOTOM_L OR CONFIG_SHIELD_LOTOM_R)
   target_include_directories(app PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
   target_sources(app PRIVATE
     src/lotom_tb_cpi_relay.c
+    src/xiao_qspi_dpd.c
   )
   if(CONFIG_SHIELD_LOTOM_L)
     target_sources(app PRIVATE
